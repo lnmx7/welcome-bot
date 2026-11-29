@@ -1,0 +1,8 @@
+{
+  "name": "welcome-bot",
+  "version": "1.0.0",
+  "description": "Discord welcome & leave bot with auto role",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": { "discord.js": "^14.16.3" }
+}
