@@ -2,7 +2,7 @@
 
 > A Discord bot that greets new members with an embed showing their avatar, member count and account age, gives them an auto role (and a separate one for bots), can send an optional DM, and says goodbye to those who leave. All texts and options live in config.js.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/welcome-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/welcome_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/welcome-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/welcome_bot.zip)
 
 **Version:** 1.1.0  
 **Language:** JavaScript  
@@ -44,6 +44,6 @@ node index.js
 بوت ديسكورد يرحّب بالأعضاء الجدد برسالة Embed فيها صورة العضو وعدد الأعضاء وعمر الحساب، يعطيهم رتبة تلقائياً (ورتبة منفصلة للبوتات)، يرسل رسالة خاصة اختيارية، ويودّع من يغادر. كل النصوص والخيارات من ملف config.js.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/welcome-bot/releases)
